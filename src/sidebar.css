@@ -1,0 +1,60 @@
+.navbar-nav {
+  list-style: none;
+  padding-left: 0;
+  margin-left: 0;
+}
+
+.btn-outline-primary {
+  font-size: 21px;     /* bigger font */
+  padding: 15px 28px;  /* bigger size */
+  width: 230px;        /* optional */
+  height: 150px;        /* optional */
+  font-style: italic;
+  background-color: rgb(67, 67, 69);
+  
+}
+
+.btn-outline-primary:active,
+.btn-outline-primary:focus {
+  font-size: 21px;     /* bigger font */
+  padding: 15px 28px;  /* bigger size */
+  width: 230px;        /* optional */
+  height: 150px;        /* optional */
+  background-color: #f1efeb; /* your clicked color */
+  color: rgb(227, 28, 74); /* text color when clicked */
+  font-style: initial;
+  border-color: #4a93dd;
+  outline: none; /* removes the focus outline */
+}
+
+
+.navbar-nav {
+  list-style: none;
+  padding-left: 0;
+  margin-left: 0;
+}
+
+.btn-outline-primary {
+  font-size: 21px;     /* bigger font */
+  padding: 15px 28px;  /* bigger size */
+  width: 230px;        /* optional */
+  height: 150px;        /* optional */
+  font-style: italic;
+  background-color: rgb(113, 113, 118);
+  
+}
+
+.btn-outline-primary:active,
+.btn-outline-primary:focus {
+  font-size: 21px;     /* bigger font */
+  padding: 15px 28px;  /* bigger size */
+  width: 230px;        /* optional */
+  height: 150px;        /* optional */
+  background-color: #f1efeb; /* your clicked color */
+  color: rgb(227, 28, 74); /* text color when clicked */
+  font-style: initial;
+  border-color: #4a93dd;
+  outline: none; /* removes the focus outline */
+}
+
+
